@@ -1,1 +1,8 @@
-
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+Pillow
+numpy
+python -m uvicorn main:app --reload
